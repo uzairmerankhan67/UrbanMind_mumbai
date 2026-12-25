@@ -1,0 +1,13 @@
+streamlit
+plotly
+pydeck
+fastapi
+uvicorn
+pydantic
+pandas
+numpy
+scikit-learn
+joblib
+requests
+pytest
+httpx

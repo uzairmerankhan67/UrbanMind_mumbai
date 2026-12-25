@@ -1,0 +1,4 @@
+- large_cities_2023.csv: OpenCity, "Large Cities Road Accidents and Fatalities 2023" (source: MoRTH).
+- All other CSVs: hand-transcribed from Mumbai Road Safety Annual Report 2019 (Mumbai Traffic Control Branch / BIGRS), pages 10, 11, 13, 23-26.
+- The report's summary says deaths fell to 475 in 2019; its figures and tables give 447 (475 is 2018). 447 is used.
+- MoRTH city totals and police report totals are compiled separately; do not join them into one trend.
